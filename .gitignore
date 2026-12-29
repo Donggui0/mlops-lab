@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+id_ed25519*
+id_rsa*
+
+# Kubernetes credentials
+.kube/
+kubeconfig
+kubeconfig.yaml
+
+# Local data and model outputs
+data/
+models/
+artifacts/
+
+# Logs
+*.log
